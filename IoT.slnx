@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/docker/">
+    <File Path="docker/docker-compose.yml" />
+    <File Path="docker/Dockerfile.api" />
+  </Folder>
+  <Folder Name="/docs/">
+    <File Path="docs/Architecture.md" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/DeviceSimulator/DeviceSimulator.csproj" />
+    <Project Path="src/EventProcessor/EventProcessor.csproj" />
+    <Project Path="src/IoTAPI/IoTAPI.csproj" />
+    <Project Path="src/Shared/Shared.csproj" />
+  </Folder>
+  <Folder Name="/方案項目/">
+    <File Path="README.md" />
+  </Folder>
+</Solution>
